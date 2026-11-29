@@ -1,0 +1,5 @@
+# Скопируйте этот файл в config/application-local.properties.
+# Копию с ключами в git не кладут. Имя application-local.properties уже в .gitignore.
+# Quarkus читает его из корня проекта, когда вы запускаете ./gradlew quarkusDev или java -jar.
+gyphi.api.key=
+exchange.api.id=

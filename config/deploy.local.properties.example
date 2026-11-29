@@ -1,0 +1,18 @@
+# Скопируйте этот файл в config/deploy.local.properties.
+# Копию с адресом сервера в git не кладут. Кодировка UTF-8.
+# С этой машины команда ssh пользователь@хост уже должна проходить по ключу.
+
+# Куда класть jar и Dockerfile. Каталог абсолютный, его создаст задача.
+deploy.host=
+deploy.user=
+deploy.ssh.port=22
+deploy.path=/opt/check-currency-vc
+
+# Имя контейнера, который задача удаляет и запускает заново.
+deploy.container=check-currency-vc
+# Проброс порта: порт хоста и порт в контейнере.
+deploy.publish=8080:8080
+
+# Имя и тег образа на сервере.
+docker.image=check-currency-vc
+docker.tag=1.0.0

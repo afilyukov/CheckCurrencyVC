@@ -1,0 +1,10 @@
+.gradle/
+build/
+.idea/
+.gigaide/
+*.iml
+.DS_Store
+out/
+
+config/application-local.properties
+config/deploy.local.properties
